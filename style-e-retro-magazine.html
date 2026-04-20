@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>咋说 — 风格E: 复古杂志风</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Source Sans 3','PingFang SC',sans-serif;background:#F4F1EA;color:#1a1a1a;overflow-x:hidden}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:#F4F1EA;border-bottom:3px double rgba(0,0,0,.15)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#1a1a1a;font-size:28px;font-weight:700;font-family:'Playfair Display',serif;letter-spacing:-1px}
+.logo-mark{width:32px;height:32px;border:2px solid #B22222;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;color:#B22222;font-family:'Source Sans 3',sans-serif}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{text-decoration:none;color:rgba(26,26,26,.5);font-size:14px;font-weight:500;text-transform:uppercase;letter-spacing:1px;transition:color .2s}
+.nav-links a:hover{color:#B22222}
+.nav-cta{padding:8px 20px;background:#B22222;color:#F4F1EA;text-decoration:none;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:1px;transition:all .3s}
+.nav-cta:hover{background:#8B1A1A}
+
+.hero{padding:140px 32px 60px;max-width:1200px;margin:0 auto}
+.hero-header{display:flex;align-items:flex-start;justify-content:space-between;border-bottom:1px solid rgba(0,0,0,.2);padding-bottom:24px;margin-bottom:48px}
+.hero-issue{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:2px;color:rgba(26,26,26,.4)}
+.hero-date{font-size:12px;color:rgba(26,26,26,.4)}
+
+.hero-main{display:grid;grid-template-columns:2fr 1fr;gap:60px;align-items:start}
+.hero-left h1{font-family:'Playfair Display',serif;font-size:clamp(48px,6vw,80px);font-weight:700;line-height:1.05;letter-spacing:-1px;margin-bottom:24px;color:#1a1a1a}
+.hero-left .subtitle{font-family:'Playfair Display',serif;font-size:22px;font-weight:400;font-style:italic;color:rgba(26,26,26,.5);margin-bottom:32px;line-height:1.5}
+.hero-left p{font-size:16px;color:rgba(26,26,26,.6);line-height:1.8;margin-bottom:32px;max-width:480px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{padding:12px 28px;background:#B22222;color:#F4F1EA;text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.5px;transition:all .3s}
+.btn-primary:hover{background:#8B1A1A}
+.btn-secondary{padding:12px 28px;background:transparent;color:#1a1a1a;text-decoration:none;font-size:14px;font-weight:600;border:1px solid rgba(0,0,0,.25);transition:all .3s}
+.btn-secondary:hover{border-color:#B22222;color:#B22222}
+
+.hero-right{border-left:1px solid rgba(0,0,0,.15);padding-left:40px}
+.toc-title{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:2px;color:rgba(26,26,26,.4);margin-bottom:20px}
+.toc-item{padding:12px 0;border-bottom:1px solid rgba(0,0,0,.08);font-size:14px;color:rgba(26,26,26,.6)}
+.toc-item strong{color:#1a1a1a;font-weight:600}
+.toc-num{color:#B22222;font-weight:700;margin-right:8px;font-size:12px}
+
+.features{padding:80px 32px 120px;max-width:1200px;margin:0 auto;border-top:1px solid rgba(0,0,0,.15)}
+.features-header{display:flex;align-items:center;gap:16px;margin-bottom:48px}
+.features-header h2{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;letter-spacing:-.5px}
+.features-header .line{flex:1;height:1px;background:rgba(0,0,0,.1)}
+.features-header .label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:2px;color:#B22222}
+
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.feature-card{border:1px solid rgba(0,0,0,.12);padding:36px 28px;transition:all .3s}
+.feature-card:hover{border-color:#B22222;box-shadow:4px 4px 0 rgba(178,34,34,.1)}
+.feature-num{font-size:11px;font-weight:700;color:#B22222;margin-bottom:16px;letter-spacing:1px}
+.feature-card h3{font-family:'Playfair Display',serif;font-size:22px;font-weight:600;margin-bottom:12px}
+.feature-card p{font-size:14px;color:rgba(26,26,26,.55);line-height:1.7}
+
+@media(max-width:768px){.hero-main{grid-template-columns:1fr}.hero-right{display:none}.features-grid{grid-template-columns:1fr}.nav-links{display:none}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo"><div class="logo-mark">怎</div><span>咋说</span></a>
+    <div class="nav-links">
+      <a href="#">人物库</a>
+      <a href="#">蒸馏工厂</a>
+      <a href="#">多视角对比</a>
+      <a href="#">定价</a>
+    </div>
+    <a href="#" class="nav-cta">免费体验</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-header">
+    <span class="hero-issue">ZASHUO MAGAZINE &nbsp;|&nbsp; ISSUE 001</span>
+    <span class="hero-date">EST. 2026</span>
+  </div>
+  <div class="hero-main">
+    <div class="hero-left">
+      <h1>看看他会<br>怎么说</h1>
+      <div class="subtitle">"The best way to learn is to borrow someone else's brain."</div>
+      <p>输入一个人名，让乔布斯、马斯克、芒格、张一鸣给你打工。不是模仿，是提炼思维框架。基于深度调研的 AI 人物思维分身平台。</p>
+      <div class="hero-btns">
+        <a href="#" class="btn-primary">免费开始使用 →</a>
+        <a href="#" class="btn-secondary">观看演示</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="toc-title">IN THIS ISSUE</div>
+      <div class="toc-item"><span class="toc-num">01</span><strong>人物库</strong> — 20+ 预置人物</div>
+      <div class="toc-item"><span class="toc-num">02</span><strong>蒸馏工厂</strong> — 自定义人物分身</div>
+      <div class="toc-item"><span class="toc-num">03</span><strong>多视角对比</strong> — 同题多答</div>
+      <div class="toc-item"><span class="toc-num">04</span><strong>风格改写</strong> — 换个口吻说</div>
+      <div class="toc-item"><span class="toc-num">05</span><strong>我的分身</strong> — 克隆你自己</div>
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="features-header">
+    <span class="label">FEATURES</span>
+    <h2>三大核心能力</h2>
+    <div class="line"></div>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-num">FEATURE 01</div>
+      <h3>人物库</h3>
+      <p>20+ 预置人物即开即用。乔布斯、马斯克、芒格、费曼、张一鸣…每个都经过深度调研与质量验证，不是 prompt 套壳。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-num">FEATURE 02</div>
+      <h3>蒸馏工厂</h3>
+      <p>输入人名或上传素材，AI 自动完成 6 维度并行调研，10 分钟生成专属人物分身。心智模型、决策启发式、表达 DNA 一应俱全。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-num">FEATURE 03</div>
+      <h3>多视角对比</h3>
+      <p>输入一个问题，同时看 3 个人怎么回答。乔布斯 vs 芒格 vs 张一鸣，价值观冲突、方法论差异一目了然。</p>
+    </div>
+  </div>
+</section>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>咋说 — 风格B: 温暖人文编辑</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Noto Serif SC','Georgia',serif;background:#FAF7F2;color:#1a1a1a;overflow-x:hidden}
+
+/* Subtle paper texture overlay */
+body::before{content:'';position:fixed;inset:0;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");pointer-events:none;z-index:9999;opacity:.4}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,247,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav-inner{max-width:1100px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#1a1a1a;font-size:22px;font-weight:700;font-family:'Noto Serif SC',serif;letter-spacing:1px}
+.logo-mark{width:32px;height:32px;border-radius:50%;background:#c75b39;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;color:#fff;font-family:'Inter',sans-serif}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{text-decoration:none;color:rgba(26,26,26,.5);font-size:14px;font-family:'Inter',sans-serif;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:#c75b39}
+.nav-cta{padding:8px 22px;border-radius:4px;background:#c75b39;color:#fff;text-decoration:none;font-size:14px;font-family:'Inter',sans-serif;font-weight:500;transition:all .3s}
+.nav-cta:hover{background:#a84a2e}
+
+.hero{padding:160px 32px 100px;max-width:800px;margin:0 auto;text-align:center}
+.hero-badge{display:inline-block;padding:5px 16px;background:rgba(199,91,57,.08);border:1px solid rgba(199,91,57,.2);border-radius:4px;font-size:12px;color:#c75b39;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-bottom:32px}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:700;line-height:1.2;letter-spacing:2px;margin-bottom:28px;color:#1a1a1a}
+.hero p{font-size:19px;color:rgba(26,26,26,.55);max-width:540px;margin:0 auto 40px;line-height:1.9;font-family:'Inter',sans-serif}
+.hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.btn-primary{padding:14px 32px;border-radius:4px;background:#c75b39;color:#fff;text-decoration:none;font-size:15px;font-family:'Inter',sans-serif;font-weight:500;transition:all .3s}
+.btn-primary:hover{background:#a84a2e}
+.btn-secondary{padding:14px 32px;border-radius:4px;background:transparent;color:rgba(26,26,26,.6);text-decoration:none;font-size:15px;font-family:'Inter',sans-serif;font-weight:500;border:1px solid rgba(0,0,0,.15);transition:all .3s}
+.btn-secondary:hover{border-color:#c75b39;color:#c75b39}
+
+.divider{width:60px;height:1px;background:rgba(0,0,0,.1);margin:0 auto 80px}
+
+.features{padding:0 32px 120px;max-width:1000px;margin:0 auto}
+.section-label{text-align:center;font-size:11px;color:#c75b39;font-family:'Inter',sans-serif;font-weight:600;letter-spacing:3px;text-transform:uppercase;margin-bottom:20px}
+.features h2{text-align:center;font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:1px;margin-bottom:16px}
+.features-sub{text-align:center;font-size:17px;color:rgba(26,26,26,.5);font-family:'Inter',sans-serif;margin-bottom:72px;line-height:1.7}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.feature-card{padding:0;text-align:center}
+.feature-num{font-family:'Inter',sans-serif;font-size:13px;font-weight:600;color:#c75b39;margin-bottom:16px;letter-spacing:1px}
+.feature-card h3{font-size:22px;font-weight:600;margin-bottom:14px;letter-spacing:.5px}
+.feature-card p{font-size:15px;color:rgba(26,26,26,.5);line-height:1.9;font-family:'Inter',sans-serif}
+.feature-sep{width:30px;height:1px;background:rgba(0,0,0,.08);margin:24px auto}
+
+@media(max-width:768px){.features-grid{grid-template-columns:1fr}.nav-links{display:none}}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo"><div class="logo-mark">怎</div><span>咋说</span></a>
+    <div class="nav-links">
+      <a href="#">人物库</a>
+      <a href="#">蒸馏工厂</a>
+      <a href="#">多视角对比</a>
+      <a href="#">定价</a>
+    </div>
+    <a href="#" class="nav-cta">免费体验</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-badge">AI 人物思维分身平台</div>
+  <h1>看看他会怎么说</h1>
+  <p>输入一个人名，让乔布斯、马斯克、芒格、张一鸣<br>给你打工。不是模仿，是提炼思维框架。</p>
+  <div class="hero-btns">
+    <a href="#" class="btn-primary">免费开始使用 →</a>
+    <a href="#" class="btn-secondary">观看演示</a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="features">
+  <div class="section-label">Core Features</div>
+  <h2>三大核心能力</h2>
+  <p class="features-sub">从已知人物到自定义蒸馏，覆盖思维学习的全流程</p>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-num">01</div>
+      <h3>人物库</h3>
+      <div class="feature-sep"></div>
+      <p>20+ 预设人物即开即用。乔布斯、马斯克、芒格、费曼、张一鸣…每个人物都经过深度调研与质量验证。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-num">02</div>
+      <h3>蒸馏工厂</h3>
+      <div class="feature-sep"></div>
+      <p>输入人名或上传素材，AI 自动完成 6 维度并行调研，10 分钟生成专属人物分身。心智模型、决策启发式、表达 DNA 一应俱全。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-num">03</div>
+      <h3>多视角对比</h3>
+      <div class="feature-sep"></div>
+      <p>输入一个问题，同时看 3 个人怎么回答。乔布斯 vs 芒格 vs 张一鸣，价值观冲突、方法论差异一目了然。</p>
+    </div>
+  </div>
+</section>
+</body>
+</html>
